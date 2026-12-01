@@ -1,0 +1,48 @@
+
+==============================================
+ SMARTLEARN - PRUEBAS DE RUTA BASICA
+ Funcion: calcularSM2()
+==============================================
+
+PASS: TC1 - Calidad inferior al rango
+ Resultado: Error de validacion detectado
+----------------------------------------------
+PASS: TC2 - Calidad superior al rango
+ Resultado: Error de validacion detectado
+----------------------------------------------
+PASS: TC3 - Respuesta dificil - factor minimo
+ Entrada: [ 1, 2, 6, 1.5 ]
+ Resultado: { intervalo: 1, repeticiones: 0, factorFacilidad: 1.3 }
+----------------------------------------------
+PASS: TC4 - Respuesta dificil - sin limite
+ Entrada: [ 1, 2, 6, 2.5 ]
+ Resultado: { intervalo: 1, repeticiones: 0, factorFacilidad: 1.96 }
+----------------------------------------------
+PASS: TC5 - Primer repaso exitoso
+ Entrada: [ 2, 0, 1, 1 ]
+ Resultado: { intervalo: 1, repeticiones: 1, factorFacilidad: 1.3 }
+----------------------------------------------
+PASS: TC6 - Segundo repaso exitoso
+ Entrada: [ 2, 1, 1, 1 ]
+ Resultado: { intervalo: 6, repeticiones: 2, factorFacilidad: 1.3 }
+----------------------------------------------
+PASS: TC7 - Tercer repaso exitoso
+ Entrada: [ 2, 2, 8, 1 ]
+ Resultado: { intervalo: 8, repeticiones: 3, factorFacilidad: 1.3 }
+----------------------------------------------
+PASS: TC8 - Respuesta perfecta
+ Entrada: [ 3, 0, 1, 1 ]
+ Resultado: { intervalo: 1, repeticiones: 1, factorFacilidad: 1.3 }
+----------------------------------------------
+FAIL: TC9 - Rechazar calificacion decimal
+ Entrada: [ 2.5, 0, 1, 2.5 ]
+ Esperado: Error de validacion
+ Obtenido: { intervalo: 1, repeticiones: 0, factorFacilidad: NaN }
+
+=============== RESUMEN FINAL ===============
+Total de pruebas: 9
+Aprobadas (PASS): 8
+Fallidas (FAIL): 1
+Porcentaje de aprobacion: 88.89%
+==============================================
+
